@@ -25,7 +25,7 @@ Format lain (`.csv`, `.json`, `.jsonl`) juga didukung; ubah `corpus_path` di `sr
   ```
   Skrip juga menerima berkas asli `arxiv-metadata-oai-snapshot.json`; dalam hal itu `arxiv_id` dan `kategori`
   ikut disimpan. Berkas sumber tidak di-commit karena besar (±75 MB); unduh dari Kaggle dan letakkan di `data/`.
-- **Tanggal akses:** **[ISI]**
+- **Tanggal akses:** **18 November 2026**
 - **Lisensi:** metadata arXiv Dataset di Kaggle berlisensi **CC0 1.0 (Public Domain)**. Isi artikel tetap milik
   penulisnya; korpus hanya memuat judul dan abstrak untuk keperluan pendidikan.
 - **Data pribadi:** nama penulis, submitter, dan email tidak diambil. Korpus hanya berisi judul dan abstrak.
