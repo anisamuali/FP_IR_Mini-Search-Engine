@@ -39,7 +39,7 @@ dengan efektivitas identik. Rincian di `hasil/`, grafik di `hasil/gambar/`.
 ## Struktur repositori
 
 ```
-FP_IR/
+FP_IR_Mini Search Engine/
 ├── README.md
 ├── requirements.txt
 ├── app.py                    antarmuka pencarian (Streamlit)
