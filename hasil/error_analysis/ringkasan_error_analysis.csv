@@ -1,0 +1,9 @@
+,nilai
+query_naik,16.0
+query_tetap,0.0
+query_turun,4.0
+relevan_masuk_topk_berkat_ce,61.0
+relevan_tersingkir_oleh_ce,44.0
+tidak_relevan_di_peringkat_atas_ce,3.0
+spearman_label_vs_skor_ce,0.5237527194292034
+spearman_label_vs_skor_bm25,0.21773071616789724

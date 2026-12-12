@@ -1,0 +1,4 @@
+query_id,document_id,relevance,rank_bm25,rank_ce,skor_bm25,skor_ce,judul,relevan,perubahan_rank
+Q04,DOC02954,1,7,2,15.53995741675426,5.8637733,Non-thermal leptogenesis with strongly hierarchical right handed neutrinos,False,5
+Q16,DOC05102,1,3,3,16.11406001456304,5.3099136,Percolation in a Class of Band Structured Random Matrices,False,0
+Q17,DOC09102,1,14,3,10.347017260749356,3.2094421,Thermal effects on nuclear symmetry energy with a momentum-dependent effective interaction,False,11

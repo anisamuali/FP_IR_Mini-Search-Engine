@@ -1,0 +1,45 @@
+query_id,document_id,relevance,rank_bm25,rank_ce,skor_bm25,skor_ce,judul,relevan,perubahan_rank
+Q01,DOC06297,2,8,12,26.0076484529606,4.599983,Entropy of an extremal regular black hole,True,-4
+Q01,DOC05087,2,7,11,26.124688884480964,4.7375493,Hawking radiation from the Schwarzschild black hole with a global monopole via gravitational anomaly,True,-4
+Q01,DOC08091,2,5,15,26.43788655912661,4.153781,Hawking Temperature of Dilaton Black Holes from Tunneling,True,-10
+Q03,DOC05600,2,9,14,15.969882391617611,0.7437243,On Einstein clusters as galactic dark matter halos,True,-5
+Q03,DOC09293,2,6,13,16.792943722615526,0.7846273,Constraining Warm Dark Matter using QSO gravitational lensing,True,-7
+Q03,DOC02202,2,3,25,18.48437345515699,-1.4489775,Physics Beyond the Standard Model and Dark Matter,True,-22
+Q04,DOC01485,2,9,30,14.715231301652024,2.6997678,On the exact formula for neutrino oscillation probability by Kimura; Takamura and Yokomakura,True,-21
+Q04,DOC09819,2,3,25,16.270106920671136,3.0463843,Searching for New Physics in Future Neutrino Factory Experiments,True,-22
+Q04,DOC09839,3,10,37,14.623848151053044,2.2871416,MiniBooNE Results and Neutrino Schemes with 2 sterile Neutrinos: Possible Mass Orderings and Observables related to Neutrino Masses,True,-27
+Q04,DOC00356,2,6,21,15.701585065264156,3.537347,The effect of Topcolor Assisted Technicolor; and other models; on Neutrino Oscillation,True,-15
+Q04,DOC08172,3,2,13,16.351350926046766,4.361015,Predictive Model of Inverted Neutrino Mass Hierarchy and Resonant Leptogenesis,True,-11
+Q05,DOC02542,3,6,12,18.32594412740645,4.554405,Transport measurements across a tunable potential barrier in graphene,True,-6
+Q05,DOC01022,2,10,14,17.600754031633166,4.1737146,Transverse field effect in graphene ribbons,True,-4
+Q06,DOC09238,2,7,13,24.676167852837253,5.3097095,Correlated bosons on a lattice: Dynamical mean-field theory for Bose-Einstein condensed and normal phases,True,-6
+Q06,DOC09996,2,6,18,24.830850062349672,4.8487344,Rectified momentum transport for a kicked Bose-Einstein Condensate,True,-12
+Q08,DOC08713,3,5,17,14.285078397081008,2.744397,Gauge mediated supersymmetry breaking without exotics in orbifold compactification,True,-12
+Q08,DOC05982,2,9,13,12.206554356247016,3.4970899,A natural renormalizable model of metastable SUSY breaking,True,-4
+Q09,DOC03079,2,6,19,20.845378280934472,3.2584188,A Critical Phenomenon in Solitonic Ising Chains,True,-13
+Q09,DOC02060,2,7,51,20.68764056610296,0.34617636,Calculation of critical exponents by self-similar factor approximants,True,-44
+Q10,DOC01406,2,8,20,22.395499789840603,1.5145102,Proton Decay Constraints on Low Scale AdS/CFT Unification,True,-12
+Q10,DOC04609,2,9,16,22.28705873447656,2.0566297,AdS_3; Black Holes and Higher Derivative Corrections,True,-7
+Q10,DOC03199,3,7,12,22.59866357400871,2.6693623,Cargese lectures on string theory with eight supercharges,True,-5
+Q11,DOC03578,2,5,11,20.32102952309905,1.7252957,Dynamics of Quantum Dot Nuclear Spin Polarization Controlled by a Single Electron,True,-6
+Q11,DOC02027,2,2,16,21.00069566891545,0.3794979,Discrete quantum Fourier transform in coupled semiconductor double quantum dot molecules,True,-14
+Q12,DOC02949,2,8,38,17.00514777518502,0.16855489,CMB and LSS constraints on a single-field model of inflation,True,-30
+Q12,DOC02367,2,10,19,15.597693306382428,3.7184618,Contraints on radiative dark-matter decay from the cosmic microwave background,True,-9
+Q12,DOC05174,2,3,24,18.565808208887848,2.783348,Cosmic microwave background dipole; peculiar velocity and Hubble flow,True,-21
+Q12,DOC05474,3,5,20,17.481077445669555,3.5645344,Phase analysis of the cosmic microwave background from an incomplete sky coverage,True,-15
+Q13,DOC07372,3,10,18,22.108823431447828,4.466612,Monte Carlo study of gg->H+jets contribution to Vector Boson Fusion Higgs production at the LHC,True,-8
+Q13,DOC01303,3,2,12,28.52081268339447,5.315591,Resummation Effects in the Search of SM Higgs Boson at Hadron Colliders,True,-10
+Q14,DOC02441,2,10,11,16.373634616508614,6.3887625,Dark energy from modified F(R)-scalar-Gauss-Bonnet gravity,True,-1
+Q15,DOC08202,2,7,12,15.489272676285012,1.299313,Relic gravitons as the observable for Loop Quantum Cosmology,True,-5
+Q15,DOC09489,2,2,18,16.91935482151566,0.18225482,Emergence of Fluctuations from a Tachyonic Big Bang,True,-16
+Q16,DOC03901,2,6,17,14.213264352775372,-0.72441924,Critical phenomena in complex networks,True,-11
+Q17,DOC04624,2,3,25,13.61837160497338,-1.964253,A Closer Look at a Gamma-Ray Burst,True,-22
+Q18,DOC09025,2,6,12,16.61494179362341,3.7764854,A Hubble View of Star Forming Regions in the Magellanic Clouds,True,-6
+Q18,DOC00770,3,2,11,19.35676709475954,3.814527,The Relationship Between Molecular Gas Tracers and Kennicutt-Schmidt Laws,True,-9
+Q18,DOC03484,3,8,22,16.004227539110413,1.9442699,Statistics of Core Lifetimes in Numerical Simulations of Turbulent; Magnetically Supercritical Molecular Clouds,True,-14
+Q19,DOC05178,2,4,15,18.297729801752936,-0.98866117,Mutant knots with symmetry,True,-11
+Q19,DOC02859,3,10,18,15.119820285071466,-1.5653917,A link polynomial via a vertex-edge-face state model,True,-8
+Q19,DOC01269,3,9,11,15.515668039226403,0.18787794,Thistlethwaite's theorem for virtual links,True,-2
+Q19,DOC00625,2,2,24,19.29548296180364,-2.641446,On the HOMFLY and Tutte polynomials,True,-22
+Q19,DOC08300,3,7,13,15.98226041095104,-0.43563575,A permanent formula for the Jones polynomial,True,-6
+Q20,DOC00254,2,9,28,23.84186015291205,0.79580975,Gluon Radiation of an Expanding Color Skyrmion in the Quark-Gluon Plasma,True,-19

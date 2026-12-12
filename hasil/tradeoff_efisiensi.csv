@@ -1,0 +1,2 @@
+latensi_bm25_s,latensi_total_s,ukuran_model_ce_mb,rss_sebelum_model_mb,rss_setelah_model_mb,rss_mb,waktu_bangun_indeks_s,waktu_muat_model_s,perangkat
+0.010614459999972799,4.661485984998096,86.64551162719727,447.265625,728.94140625,943.890625,1.4774306000035722,20.22882099999697,cpu

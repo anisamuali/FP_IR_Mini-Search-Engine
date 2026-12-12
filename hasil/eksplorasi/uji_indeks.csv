@@ -1,0 +1,7 @@
+,nilai
+self_retrieval_n,200.0
+self_retrieval_hit@1,0.98
+self_retrieval_hit@10,1.0
+selisih_skor_maks_vs_rank_bm25,0.0
+latensi_bm25_inverted_index_s,0.004604584299999459
+latensi_bm25_rank_bm25_s,0.013485727099999423

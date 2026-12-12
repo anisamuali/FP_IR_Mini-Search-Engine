@@ -1,0 +1,15 @@
+,nilai
+jumlah_dokumen,10000.0
+judul_kosong,0.0
+abstrak_kosong,0.0
+duplikat_judul,0.0
+duplikat_abstrak,0.0
+duplikat_judul_abstrak,0.0
+dokumen_berisi_latex,2355.0
+kata_judul_mean,9.5052
+kata_judul_median,9.0
+kata_judul_max,37.0
+kata_abstrak_mean,121.5844
+kata_abstrak_median,109.0
+kata_abstrak_min,20.0
+kata_abstrak_max,314.0

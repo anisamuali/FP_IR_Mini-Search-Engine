@@ -1,0 +1,280 @@
+query_id,document_id,relevance,rank_bm25,rank_ce,skor_bm25,skor_ce,judul,relevan,perubahan_rank
+Q01,DOC06297,2,8,12,26.0076484529606,4.599983,Entropy of an extremal regular black hole,True,-4
+Q01,DOC05087,2,7,11,26.124688884480964,4.7375493,Hawking radiation from the Schwarzschild black hole with a global monopole via gravitational anomaly,True,-4
+Q01,DOC06788,2,3,9,26.97211046851291,4.8271885,Hawking Radiation of Black Rings from Anomalies,True,-6
+Q01,DOC06060,2,10,6,25.25530198451598,5.0052423,Gravitational anomalies: a recipe for Hawking radiation,True,4
+Q01,DOC01692,2,25,10,20.94837055843677,4.7478266,Tunnelling from black holes and tunnelling into white holes,True,15
+Q01,DOC09374,2,6,2,26.271555661311083,5.1717696,"Anomalies and Hawking radiation from the Reissner-Nordstr\\\""om black hole with a global monopole",True,4
+Q01,DOC07648,2,17,7,22.72223406103314,4.9883237,Anomalies and de Sitter radiation from the generic black holes in de Sitter spaces,True,10
+Q01,DOC01223,3,9,1,25.63458006245923,5.593611,Quantum-corrected black hole thermodynamics to all orders in the Planck length,True,8
+Q01,DOC05905,2,4,3,26.7366485667454,5.170358,Hawking radiation from black holes in de Sitter spaces,True,1
+Q01,DOC08091,2,5,15,26.43788655912661,4.153781,Hawking Temperature of Dilaton Black Holes from Tunneling,True,-10
+Q01,DOC04149,2,1,8,28.776032376891735,4.9441824,Hawking Radiation from Non-Extremal D1-D5 Black Hole via Anomalies,True,-7
+Q01,DOC06952,2,2,5,28.301780913290607,5.0713487,On Hawking radiation from black rings,True,-3
+Q01,DOC00383,2,14,4,23.24193211936417,5.1215725,Hawking radiation of linear dilaton black holes,True,10
+Q02,DOC02118,2,3,9,15.872673517418905,3.6255066,Route to Room-Temperature Superconductivity from a Practical Point of View,True,-6
+Q02,DOC05482,1,6,19,13.763350366165252,1.1206629,Relativistic BCS-BEC Crossover at Finite Temperature and Its Application to Color Superconductivity,False,-13
+Q02,DOC04100,0,8,57,12.26639473671812,-3.2811146,Spin relaxation due to the Bir-Aronov-Pikus mechanism in intrinsic and $p$-type GaAs quantum wells from a fully microscopic approach,False,-49
+Q02,DOC04395,1,9,14,12.236632741549514,2.7752445,Superconductivity in epitaxial thin films of NaxCoO2 y D2O,False,-5
+Q02,DOC05323,2,7,7,13.170646253112317,3.8834743,Uniform Mixing of Antiferromagnetism and High-Tc Superconductivity in Electron-doped Layers in Four-layered Ba2Ca3Cu4O8F2 : A New Phenomenon in an Electron Underdoped RegimePhenomenon in an Electron Underdoped Regime,True,0
+Q02,DOC05255,3,23,2,9.675183542795905,5.910325,Phonon and Magnetic Pairing Mechanisms in High-Temperature Superconductors in the Strong Correlation Mode,True,21
+Q02,DOC01644,2,5,6,14.357525661902615,3.8847504,The origin of the anomalously strong influence of out-of-plane disorder on high-Tc superconductivity,True,-1
+Q02,DOC02047,1,73,4,7.155242982924268,4.6254725,Universal temperature scaling of flux line pinning in high-temperature superconducting thin films,False,69
+Q02,DOC04690,3,10,10,11.9896298769858,3.5792,k-dependent SU(4) model of high-temperature superconductivity and its coherent-state solutions,True,0
+Q02,DOC02045,2,4,3,15.111660147999672,5.295237,Stability of the superconducting state in YBa_2Cu_3O_7,True,1
+Q02,DOC04694,3,2,5,16.4682254000708,4.491516,The Origin of Fermi Arcs in Cuprate Pseudogap States and Strong Constraints on Viable Theories of High-Temperature Superconductivity,True,-3
+Q02,DOC00339,1,91,8,6.660610549001623,3.7185392,Investigation of relaxation phenomena in high-temperature superconductors HoBa2Cu3O7-d at the action of pulsed magnetic fields,False,83
+Q02,DOC08487,3,1,1,20.25481566266487,7.589525,High-Tc superconductivity originated from strong spin-charge correlation: indication from linear temperature dependence of resistivity,True,0
+Q03,DOC04310,1,8,15,16.17805920369424,0.6543028,Phenomenology of the nMSSM from colliders to cosmology,False,-7
+Q03,DOC05600,2,9,14,15.969882391617611,0.7437243,On Einstein clusters as galactic dark matter halos,True,-5
+Q03,DOC09798,3,4,4,17.893653644977505,4.427921,On electromagnetic contributions in WIMP quests,True,0
+Q03,DOC02817,3,14,6,14.818636259181275,2.940479,What it takes to measure a fundamental difference between dark matter and baryons: the halo velocity anisotropy,True,8
+Q03,DOC07141,3,16,3,14.452565295379683,5.142412,Direct Dark Matter Searches,True,13
+Q03,DOC06321,3,17,10,14.337524060178918,1.045197,WIMP identification through a combined measurement of axial and scalar couplings,True,7
+Q03,DOC08609,3,2,1,19.678108217354616,6.704022,Dark Matter from the Inert Doublet Model,True,1
+Q03,DOC06085,2,44,9,11.070536695273306,1.3618262,Dark Matter in Gauge Mediation from Emergent Supersymmetry,True,35
+Q03,DOC09293,2,6,13,16.792943722615526,0.7846273,Constraining Warm Dark Matter using QSO gravitational lensing,True,-7
+Q03,DOC08054,3,7,8,16.57577449429691,1.8656279,Towards Closing the Window on Strongly Interacting Dark Matter: Far-Reaching Constraints from Earth's Heat Flow,True,-1
+Q03,DOC02202,2,3,25,18.48437345515699,-1.4489775,Physics Beyond the Standard Model and Dark Matter,True,-22
+Q03,DOC02729,3,1,5,20.140419435044137,3.6440508,Unification and Dark Matter in a Minimal Scalar Extension of the Standard Model,True,-4
+Q03,DOC08936,3,5,2,17.79310202834568,5.4683776,Dirac Neutrino Dark Matter,True,3
+Q03,DOC09368,0,10,7,15.893643237144069,2.0560594,Light Heavy MSSM Higgs Bosons at Large tan_beta,False,3
+Q04,DOC08417,1,12,4,14.340972401806756,5.304086,Revisiting cosmological bounds on radiative neutrino lifetime,False,8
+Q04,DOC01485,2,9,30,14.715231301652024,2.6997678,On the exact formula for neutrino oscillation probability by Kimura; Takamura and Yokomakura,True,-21
+Q04,DOC02954,1,7,2,15.53995741675426,5.8637733,Non-thermal leptogenesis with strongly hierarchical right handed neutrinos,False,5
+Q04,DOC09819,2,3,25,16.270106920671136,3.0463843,Searching for New Physics in Future Neutrino Factory Experiments,True,-22
+Q04,DOC08481,2,35,1,10.577238287722096,6.035085,Massive and Massless Neutrinos on Unbalanced Seesaws,True,34
+Q04,DOC09471,2,18,3,12.862120271097696,5.704959,Challenging Lorentz noninvariant neutrino oscillations without neutrino masses,True,15
+Q04,DOC06903,3,4,6,15.903543320371964,5.20346,Prospects for Constraining Neutrino Mass Using Planck and Lyman-Alpha Forest Data,True,-2
+Q04,DOC07805,2,38,7,10.392426898978362,5.18288,The first second of SN1987A neutrino emission,True,31
+Q04,DOC03997,3,8,9,14.89389270083816,4.674876,Sterile neutrino oscillations after first MiniBooNE results,True,-1
+Q04,DOC02510,3,1,8,20.09327061914125,5.1555567,CPT and lepton number violation in neutrino sector: Modified mass matrix and oscillation due to gravity,True,-7
+Q04,DOC03729,2,5,10,15.7738061476359,4.4879484,Neutrino Mixing and Leptogenesis in Type-II Seesaw Scenarios with Left-Right Symmetry,True,-5
+Q04,DOC09839,3,10,37,14.623848151053044,2.2871416,MiniBooNE Results and Neutrino Schemes with 2 sterile Neutrinos: Possible Mass Orderings and Observables related to Neutrino Masses,True,-27
+Q04,DOC09320,1,14,5,14.087349311704584,5.2677374,Measurement of Muon Neutrino Quasi-Elastic Scattering on Carbon,False,9
+Q04,DOC00356,2,6,21,15.701585065264156,3.537347,The effect of Topcolor Assisted Technicolor; and other models; on Neutrino Oscillation,True,-15
+Q04,DOC08172,3,2,13,16.351350926046766,4.361015,Predictive Model of Inverted Neutrino Mass Hierarchy and Resonant Leptogenesis,True,-11
+Q05,DOC03071,3,8,9,17.90748335962637,4.9379272,Graphene Spin Valve Devices,True,-1
+Q05,DOC03387,3,3,5,18.82467591399805,5.1711497,Quantum Hall Effect in a Graphene p-n Junction,True,-2
+Q05,DOC02542,3,6,12,18.32594412740645,4.554405,Transport measurements across a tunable potential barrier in graphene,True,-6
+Q05,DOC07672,1,9,19,17.620985614337684,2.5178485,Hydrogen adsorption on boron doped graphene: an {\\it ab initio} study,False,-10
+Q05,DOC04410,3,7,6,18.0423861834163,5.143877,Transport in disordered graphene nanoribbons,True,1
+Q05,DOC05391,3,20,2,14.692842826611017,5.8296795,A self-consistent theory for graphene transport,True,18
+Q05,DOC02063,1,11,10,17.5009690216407,4.8390613,Graphene bilayer with a twist: electronic structure,False,1
+Q05,DOC09880,3,5,3,18.65639598143157,5.594102,Electronic transport in normal-conductor/graphene/normal-conductor junctions and conditions for insulating behavior at a finite charge-carrier density,True,2
+Q05,DOC09769,3,17,8,15.35922134708631,4.992641,Elastic scattering theory and transport in graphene,True,9
+Q05,DOC06847,3,1,1,22.024803309717264,6.6125727,Electronic transport and quantum Hall effect in bipolar graphene p-n-p junction,True,0
+Q05,DOC09621,1,2,4,19.016100223498384,5.1847606,Tailoring Graphene with Metals on Top,False,-2
+Q05,DOC06691,3,4,7,18.706669887339007,5.1197443,Charge and Spin Transport at the Quantum Hall Edge of Graphene,True,-3
+Q05,DOC01022,2,10,14,17.600754031633166,4.1737146,Transverse field effect in graphene ribbons,True,-4
+Q06,DOC08506,3,9,7,24.4837665364216,7.195393,Delocalizing transition in one-dimensional condensates in optical lattices due to inhomogeneous interactions,True,2
+Q06,DOC07099,1,8,12,24.55392762115804,5.687486,Bogoliubov spectrum of a cigar shaped Fermi superfluid in an optical lattice at the BEC-BCS crossover,False,-4
+Q06,DOC02670,3,13,6,22.993318663767745,7.294212,Polaron Physics in Optical Lattices,True,7
+Q06,DOC07137,3,2,4,29.715469938968614,8.45137,Hall effects in Bose-Einstein condensates in a rotating optical lattice,True,-2
+Q06,DOC03886,3,1,1,29.88607017080144,8.90195,The solitons redistribution in Bose-Einstein condensate in quasiperiodic optical lattice,True,0
+Q06,DOC09238,2,7,13,24.676167852837253,5.3097095,Correlated bosons on a lattice: Dynamical mean-field theory for Bose-Einstein condensed and normal phases,True,-6
+Q06,DOC06982,1,10,37,24.32178868660092,2.4968863,Generation of linear waves in the flow of Bose-Einstein condensate past an obstacle,False,-27
+Q06,DOC06145,3,5,2,24.918292468564157,8.634083,Coherence Properties of a Bose-Einstein Condensate in an Optical Superlattice,True,3
+Q06,DOC09160,3,4,10,25.866204809193828,6.639352,Vortex Lattice Structures of a Bose-Einstein Condensate in a Rotating Triangular Lattice Potential,True,-6
+Q06,DOC08107,3,36,9,17.501920619439236,6.7410455,Signal of Bose condensation in an optical lattice at finite temperature,True,27
+Q06,DOC04245,3,43,8,16.083847484671633,7.164056,Symmetric and asymmetric solitons in linearly coupled Bose-Einstein condensates trapped in optical lattices,True,35
+Q06,DOC08077,3,3,3,27.57315975943593,8.631729,Sound speed of a Bose-Einstein condensate in an optical lattice,True,0
+Q06,DOC09996,2,6,18,24.830850062349672,4.8487344,Rectified momentum transport for a kicked Bose-Einstein Condensate,True,-12
+Q06,DOC09351,3,15,5,22.580545184365608,8.32457,Quantum Field Theoretical Analysis on Unstable Behavior of Bose-Einstein Condensates in Optical Lattices,True,10
+Q07,DOC05422,3,1,3,23.174633100745112,4.3975005,Searching for Gravitational Waves from Binary Inspirals with LIGO,True,-2
+Q07,DOC02915,1,4,10,18.884680804068324,1.3283877,Gravitational waves from galaxy encounters,False,-6
+Q07,DOC03657,3,19,7,12.474518181398146,1.7684116,Phenomenological template family for black-hole coalescence waveforms,True,12
+Q07,DOC03268,3,2,2,20.07061482249091,4.725209,Search for gravitational waves from binary inspirals in S3 and S4 LIGO data,True,0
+Q07,DOC07269,3,10,5,15.944874293361805,3.478488,Gravitational waveforms for finite mass binaries,True,5
+Q07,DOC05955,1,9,11,15.995197343465572,1.1796606,Massive perturbers and the efficient merger of binary massive black holes,False,-2
+Q07,DOC09664,2,6,8,18.32713124333289,1.5264698,Host Galaxies Catalog Used in LIGO Searches for Compact Binary Coalescence Events,True,-2
+Q07,DOC05365,3,5,6,18.63714442136107,2.5297232,Searching for Gravitational Radiation from Binary Black Hole MACHOs in the Galactic Halo,True,-1
+Q07,DOC01911,3,7,1,18.23494938544409,4.8112636,The spin-flip phenomenon in supermassive black hole binary mergers,True,6
+Q07,DOC03367,3,8,4,18.163487751395422,4.357104,Second and higher-order quasi-normal modes in binary black hole mergers,True,4
+Q07,DOC09934,1,3,9,19.4125378961797,1.4036847,Rapid Formation of Supermassive Black Hole Binaries in Galaxy Mergers with Gas,False,-6
+Q08,DOC00960,1,24,5,9.417067930862007,4.73596,A kind of prediction from string phenomenology: extra matter at low energy,False,19
+Q08,DOC08713,3,5,17,14.285078397081008,2.744397,Gauge mediated supersymmetry breaking without exotics in orbifold compactification,True,-12
+Q08,DOC05982,2,9,13,12.206554356247016,3.4970899,A natural renormalizable model of metastable SUSY breaking,True,-4
+Q08,DOC01053,3,8,3,12.429238071387164,5.1804566,Gauge Mediation in String Theory,True,5
+Q08,DOC03890,2,2,4,15.130869833226022,5.0237837,Warping and Supersymmetry Breaking,True,-2
+Q08,DOC00159,2,10,6,11.99159462077737,4.319721,Supersymmetry breaking metastable vacua in runaway quiver gauge theories,True,4
+Q08,DOC07128,3,3,8,14.626161176678291,3.9029107,SUSY Breaking at the Tip of Throat and Mirage Mediation,True,-5
+Q08,DOC09377,1,7,28,12.782554346752647,1.0718901,Inflaton Decay in Supergravity,False,-21
+Q08,DOC03469,3,6,10,14.168352333729157,3.8904374,A Gravity Dual and LHC Study of Single-Sector Supersymmetry Breaking,True,-4
+Q08,DOC03245,2,11,7,11.83690576949754,3.9152696,Kaluza-Klein Induced Supersymmetry Breaking for Braneworlds in Type IIB Supergravity,True,4
+Q08,DOC02411,2,4,2,14.530238495463848,5.8568983,Supersymmetry breaking by constant superpotentials and O'Raifeartaigh model in warped space,True,2
+Q08,DOC03346,3,1,1,16.89615390582409,7.0347333,Phenomenology of GUT-less Supersymmetry Breaking,True,0
+Q08,DOC00716,3,26,9,9.278698482920555,3.8919756,Jumping Through Loops: On Soft Terms from Large Volume Compactifications,True,17
+Q09,DOC00410,3,1,3,26.271762619300382,6.5217414,The 3D +-J Ising model at the ferromagnetic transition line,True,-2
+Q09,DOC01892,3,12,6,18.955880301839287,5.748789,Corner Transfer Matrix Renormalization Group Method Applied to the Ising Model on the Hyperbolic Plane,True,6
+Q09,DOC01091,3,4,4,21.328486855049945,6.2750845,Conjugate field and fluctuation-dissipation relation for the dynamic phase transition in the two-dimensional kinetic Ising model,True,0
+Q09,DOC05972,2,15,5,18.03256834430222,6.0893164,Nonequilibrium critical relaxation at a first-order phase transition point,True,10
+Q09,DOC07666,2,9,9,20.26785890992881,5.4411488,Phase transition in compressible Ising systems at fixed volume,True,0
+Q09,DOC03079,2,6,19,20.845378280934472,3.2584188,A Critical Phenomenon in Solitonic Ising Chains,True,-13
+Q09,DOC05368,3,2,7,24.43386182367092,5.727601,Weak first order transition in the three-dimensional site-diluted Ising antiferromagnet in a magnetic field,True,-5
+Q09,DOC05775,3,10,8,19.49046381089866,5.6722245,Field induced tricritical behavior in the S=1/2 quasi one-dimensional frustrated Ising antiferromagnet,True,2
+Q09,DOC07817,3,5,2,20.98773180703977,6.6918225,Nature of phase transition in magnetic thin films,True,3
+Q09,DOC04908,2,3,10,23.746936648776472,4.8467116,Conjectures on exact solution of three - dimensional (3D) simple orthorhombic Ising lattices,True,-7
+Q09,DOC08227,1,8,11,20.30138055261621,4.499258,Study of Damage Propagation at the Interface Localization-Delocalization Transition of the Confined Ising Model,False,-3
+Q09,DOC02847,2,20,1,16.839636441647773,6.7360563,Fidelity approach to quantum phase transitions: finite size scaling for quantum Ising model in a transverse field,True,19
+Q09,DOC02060,2,7,51,20.68764056610296,0.34617636,Calculation of critical exponents by self-similar factor approximants,True,-44
+Q10,DOC05946,2,12,3,21.43194146127802,4.0387807,Scattering amplitudes in strongly coupled N=4 SYM from semiclassical strings in AdS,True,9
+Q10,DOC05976,1,5,11,24.50233180029155,2.7231972,A Short Review of Time Dependent Solutions and Space-like Singularities in String Theory,False,-6
+Q10,DOC07647,2,22,8,18.29685769467627,3.1934273,Metallic AdS/CFT,True,14
+Q10,DOC08267,2,2,2,27.20225379253593,4.30222,Hagedorn Strings and Correspondence Principle in AdS(3),True,0
+Q10,DOC09594,2,18,6,18.93757566358668,3.2821553,Strings for Quantumchromodynamics,True,12
+Q10,DOC06653,2,11,7,21.53006423184134,3.2025702,A review of integrable deformations in AdS/CFT,True,4
+Q10,DOC06581,3,1,1,31.964709936893332,6.019496,Euclidean Wormholes in String Theory,True,0
+Q10,DOC01406,2,8,20,22.395499789840603,1.5145102,Proton Decay Constraints on Low Scale AdS/CFT Unification,True,-12
+Q10,DOC04609,2,9,16,22.28705873447656,2.0566297,AdS_3; Black Holes and Higher Derivative Corrections,True,-7
+Q10,DOC09548,2,3,4,26.30706320917701,4.026859,AdS/CFT Correspondence as a Consequence of Scale Invariance,True,-1
+Q10,DOC01667,1,4,5,26.194140008479184,3.7424605,An Exotic Approach to Hadron Physics,False,-1
+Q10,DOC00231,2,6,9,23.586273493613344,3.0249448,Viscosity; Black Holes; and Quantum Field Theory,True,-3
+Q10,DOC03199,3,7,12,22.59866357400871,2.6693623,Cargese lectures on string theory with eight supercharges,True,-5
+Q10,DOC05704,1,10,28,22.24393673318196,0.48676595,Maximally Supersymmetric Planar Yang-Mills Amplitudes at Five Loops,False,-18
+Q10,DOC04428,2,26,10,17.878050653438464,2.9548757,Dimensional Duality,True,16
+Q11,DOC03405,1,18,9,15.558989978916092,2.1059895,Spin effects in single-electron transport through carbon nanotube quantum dots,False,9
+Q11,DOC07698,2,1,4,25.070356283943436,4.2689705,Improving Intrinsic Decoherence in Multi-Quantum-Dot Charge Qubits,True,-3
+Q11,DOC08789,1,6,5,20.13729579731011,3.6110387,Electric-field control of tunneling magnetoresistance effect in a Ni/InAs/Ni quantum-dot spin valve,False,1
+Q11,DOC04000,1,3,6,20.609200020735944,2.9576912,Bistability of optically-induced nuclear spin orientation in quantum dots,False,-3
+Q11,DOC04524,1,8,8,18.385484684016888,2.2169363,Theory of a Magnetically-Controlled Quantum-Dot Spin Transistor,False,0
+Q11,DOC08492,3,4,2,20.540542565986588,4.736776,Nanocrystals in silicon photonic crystal standing-wave cavities as spin-photon phase gates for quantum information processing,True,2
+Q11,DOC03578,2,5,11,20.32102952309905,1.7252957,Dynamics of Quantum Dot Nuclear Spin Polarization Controlled by a Single Electron,True,-6
+Q11,DOC03116,1,9,14,18.05487152968316,0.95395344,Spin-charge filtering through a spin-orbit coupled quantum dot controlled via an Aharonov-Bohm interferometer,False,-5
+Q11,DOC08603,3,15,3,15.84534571460618,4.615308,Weak measurement of quantum dot spin qubits,True,12
+Q11,DOC02027,2,2,16,21.00069566891545,0.3794979,Discrete quantum Fourier transform in coupled semiconductor double quantum dot molecules,True,-14
+Q11,DOC00387,1,10,28,17.25151624692016,-0.8831932,Review: Semiconductor Quantum Light Sources,False,-18
+Q11,DOC02880,3,7,10,19.182487264504942,2.1000168,Spin dephasing due to a random Berry phase,True,-3
+Q11,DOC08696,3,24,1,14.286061610478304,6.878099,Optical control and decoherence of spin qubits in quantum dots,True,23
+Q11,DOC00142,3,11,7,17.119525037160656,2.7026377,Reexamination of spin decoherence in semiconductor quantum dots from equation-of-motion approach,True,4
+Q12,DOC02949,2,8,38,17.00514777518502,0.16855489,CMB and LSS constraints on a single-field model of inflation,True,-30
+Q12,DOC02367,2,10,19,15.597693306382428,3.7184618,Contraints on radiative dark-matter decay from the cosmic microwave background,True,-9
+Q12,DOC05174,2,3,24,18.565808208887848,2.783348,Cosmic microwave background dipole; peculiar velocity and Hubble flow,True,-21
+Q12,DOC03553,3,1,3,23.76358129895784,6.1869664,Probability Density of the Multipole Vectors for a Gaussian Cosmic Microwave Background,True,-2
+Q12,DOC04213,2,7,5,17.295004969504983,5.6856856,Nontrivial Geometries: Bounds on the Curvature of the Universe,True,2
+Q12,DOC02521,2,20,8,13.62422892599445,5.499981,Mapping the Cosmological Confidence Ball Surface,True,12
+Q12,DOC03958,2,13,10,14.521389807013476,5.1027203,Inflation in minimal left-right symmetric model with spontaneous D-parity breaking,True,3
+Q12,DOC07486,3,50,4,10.859590966285609,6.002156,Probing polarization states of primordial gravitational waves with CMB anisotropies,True,46
+Q12,DOC07754,3,2,2,22.604138395611752,6.90497,Detection of Gravitational Lensing in the Cosmic Microwave Background,True,0
+Q12,DOC04852,1,6,18,17.34347556681559,3.9395287,What Can the Cosmic Microwave Background Tell Us About the Outer Solar System?,False,-12
+Q12,DOC08806,3,22,9,13.41855244419777,5.472043,CMB Constraint on Radion Evolution in the Brane World Scenario,True,13
+Q12,DOC05474,3,5,20,17.481077445669555,3.5645344,Phase analysis of the cosmic microwave background from an incomplete sky coverage,True,-15
+Q12,DOC03630,3,54,7,10.66150875895184,5.6460047,Alignment and signed-intensity anomalies in WMAP data,True,47
+Q12,DOC03954,1,9,23,16.430758671941692,2.796618,The Hot Inter-Galactic Medium and the Cosmic Microwave Background,False,-14
+Q12,DOC03064,3,68,1,9.862396115136251,7.3769846,Cosmological applications of a wavelet analysis on the sphere,True,67
+Q12,DOC06033,3,4,6,17.865303664827543,5.6672907,Probing for Dynamics of Dark-Energy in Mass Varying Neutrinos: Cosmic Microwave Background Radiation and Large Scale Structure,True,-2
+Q13,DOC00001,1,8,24,24.54250188431728,3.82385,Calculation of prompt diphoton production cross sections at Tevatron and LHC energies,False,-16
+Q13,DOC07663,3,11,5,21.943108971049657,8.116896,Higgs boson production at the LHC: transverse-momentum resummation and rapidity dependence,True,6
+Q13,DOC06523,3,6,4,25.67548529029152,8.289447,Prospects for the search for Higgs bosons with vector boson fusion processes at the LHC,True,2
+Q13,DOC06558,3,1,3,35.18469014680482,8.383314,Distributions for MSSM Higgs boson + jet production at hadron colliders,True,-2
+Q13,DOC00281,0,7,32,25.10192361263285,2.5501468,QED x QCD Resummation and Shower/ME Matching for LHC Physics,False,-25
+Q13,DOC08856,2,25,7,16.677196144795055,7.490276,Pair Production of Doubly-Charged Scalars: Neutrino Mass Constraints and Signals at the LHC,True,18
+Q13,DOC07372,3,10,18,22.108823431447828,4.466612,Monte Carlo study of gg->H+jets contribution to Vector Boson Fusion Higgs production at the LHC,True,-8
+Q13,DOC00817,2,4,6,26.20623955318072,7.8966208,Associated production of the charged Higgs boson and single top quark at the LHC,True,-2
+Q13,DOC07719,0,5,10,26.149411687276725,6.1117625,Heavy chiral bosons search at hadron colliders,False,-5
+Q13,DOC01303,3,2,12,28.52081268339447,5.315591,Resummation Effects in the Search of SM Higgs Boson at Hadron Colliders,True,-10
+Q13,DOC03926,3,13,9,21.1142373191172,6.8078876,Higgs boson production with one bottom quark including higher-order soft-gluon corrections,True,4
+Q13,DOC03242,2,3,1,26.527036271386716,9.017177,Production of Higgs boson excitations of universal extra dimension at the Large Hadron Collider,True,2
+Q13,DOC01942,3,29,8,16.057139710626487,7.056157,Search for a Higgs boson produced in association with a Z boson in ppbar collisions,True,21
+Q13,DOC07185,3,9,2,23.832560422104294,8.797423,Higgs-pair Production in Littlest Higgs Model with T-parity,True,7
+Q14,DOC04201,3,5,1,17.78800013383546,8.684853,Dark energy; cosmological constant and neutrino mixing,True,4
+Q14,DOC08230,2,20,8,14.576258616584076,6.6700096,The Future of the Local Large Scale Structure: the roles of Dark Matter and Dark Energy,True,12
+Q14,DOC01102,1,4,10,18.28205568992831,6.4496775,Inflation; bifurcations of nonlinear curvature Lagrangians and dark energy,False,-6
+Q14,DOC02441,2,10,11,16.373634616508614,6.3887625,Dark energy from modified F(R)-scalar-Gauss-Bonnet gravity,True,-1
+Q14,DOC02061,2,9,7,16.51818311293336,7.0396886,Strange stars and the cosmological constant problem,True,2
+Q14,DOC05794,3,3,5,18.285576836127724,7.631519,Can we ever distinguish between quintessence and a cosmological constant?,True,-2
+Q14,DOC05962,3,7,4,17.03312821080298,7.8494773,Dark Energy: A Unifying View,True,3
+Q14,DOC09929,3,6,6,17.724450306790317,7.6208553,The cosmological constant and dark energy in braneworlds,True,0
+Q14,DOC08333,3,2,3,19.26723819026553,7.9087396,Fine Structure of Dark Energy and New Physics,True,-1
+Q14,DOC06352,3,1,2,19.280588199185576,8.047844,Dark Energy and Gravity,True,-1
+Q14,DOC07873,3,8,9,17.027289251121143,6.6290436,Resource Letter: Dark Energy and the Accelerating Universe,True,-1
+Q15,DOC00204,3,63,5,7.580100869725908,3.6140728,Curvature and isocurvature perturbations in two-field inflation,True,58
+Q15,DOC08202,2,7,12,15.489272676285012,1.299313,Relic gravitons as the observable for Loop Quantum Cosmology,True,-5
+Q15,DOC02210,3,1,3,16.95202941951913,4.153758,Boundary Effects in Local Inflation and Spectrum of Density Perturbations,True,-2
+Q15,DOC08602,1,4,34,15.958874371295412,-2.8084307,Lattice Refining Loop Quantum Cosmology and Inflation,False,-30
+Q15,DOC03438,3,6,2,15.532048737932186,5.07166,Inflationary Perturbations: the Cosmological Schwinger Effect,True,4
+Q15,DOC05532,1,5,6,15.638197011353611,3.4540606,Scalar perturbations in braneworld cosmology,False,-1
+Q15,DOC03106,2,23,9,9.993694451339842,2.472263,Assisted chaotic inflation in brane-world cosmology,True,14
+Q15,DOC07008,1,10,39,13.718598242232137,-3.2698386,Instanton transition in thermal and moduli deformed de Sitter cosmology,False,-29
+Q15,DOC07547,3,53,7,7.9676593283950305,3.3801622,Semiclassical Approximations to Cosmological Perturbations,True,46
+Q15,DOC08001,3,32,1,9.128340577344977,5.3730016,The Maximal Amount of Gravitational Waves in the Curvaton Scenario,True,31
+Q15,DOC01870,1,28,10,9.423036242632977,2.0761309,Second-order perturbations of cosmological fluids: Relativistic effects of pressure; multi-component; curvature; and rotation,False,18
+Q15,DOC00997,1,9,22,14.078101919272273,-1.0161326,The Measure for the Multiverse and the Probability for Inflation,False,-13
+Q15,DOC09489,2,2,18,16.91935482151566,0.18225482,Emergence of Fluctuations from a Tachyonic Big Bang,True,-16
+Q15,DOC03189,1,8,20,15.103371575270833,-0.6028107,Inflationary Cosmology Connecting Dark Energy and Dark Matter,False,-12
+Q15,DOC04116,1,26,4,9.858871832572516,3.7104907,Cosmological perturbations in Palatini modified gravity,False,22
+Q15,DOC06470,1,3,8,16.0641228144926,2.5726428,Inflationary universe in loop quantum cosmology,False,-5
+Q16,DOC05102,1,3,3,16.11406001456304,5.3099136,Percolation in a Class of Band Structured Random Matrices,False,0
+Q16,DOC00473,3,4,6,15.846868381748989,3.7184587,Weighted percolation on directed networks,True,-2
+Q16,DOC05478,1,19,10,11.358482489599009,2.0583389,A coarse graining for the Fortuin-Kasteleyn measure in random media,False,9
+Q16,DOC09048,1,20,4,11.358482489599009,5.3039255,Superdiffusion in a Model for Diffusion in a Molecularly Crowded Environment,False,16
+Q16,DOC08256,1,10,14,12.78240494407748,-0.3645847,Approximating the largest eigenvalue of network adjacency matrices,False,-4
+Q16,DOC03977,3,2,1,18.6156987989967,6.9079256,Percolation transition in networks with degree-degree correlation,True,1
+Q16,DOC05398,3,1,2,19.440490104913486,5.8256745,Numerical evaluation of the upper critical dimension of percolation in scale-free networks,True,-1
+Q16,DOC00190,0,9,25,13.507878975546282,-2.118412,Analysis of random Boolean networks using the average sensitivity,False,-16
+Q16,DOC07700,0,8,8,13.877129913272618,2.884932,Symmetrized models of last passage percolation and non-intersecting lattice paths,False,0
+Q16,DOC03901,2,6,17,14.213264352775372,-0.72441924,Critical phenomena in complex networks,True,-11
+Q16,DOC04384,1,7,9,13.952476424454602,2.798342,Space-time percolation,False,-2
+Q16,DOC08303,3,5,5,15.43610502073075,4.4500904,Site Percolation on Planar $\\Phi^{3}$ Random Graphs,True,0
+Q16,DOC02477,1,36,7,9.908169489096064,3.0437877,Vacant Set of Random Interlacements and Percolation,False,29
+Q17,DOC07630,1,5,13,11.791672204157766,-0.77806807,8.4GHz VLBI observations of SN2004et in NGC6946,False,-8
+Q17,DOC03948,1,6,6,11.68910268749984,1.28952,Fifteen Years of High-Resolution Radio Imaging of Supernova 1987A,False,0
+Q17,DOC08488,1,10,9,10.856212130030634,-0.10443744,The physics of strong magnetic fields in neutron stars,False,1
+Q17,DOC00210,1,9,18,11.023158563320974,-1.2226152,The Radio Emission; X-ray Emission; and Hydrodynamics of G328.4+0.2: A Comprehensive Analysis of a Luminous Pulsar Wind Nebula; its Neutron Star; and the Progenitor Supernova Explosion,False,-9
+Q17,DOC09438,1,44,8,6.740723056050657,0.75943995,The Evolution of Supernovae in Circumstellar Wind Bubbles II: Case of a Wolf-Rayet star,False,36
+Q17,DOC04624,2,3,25,13.61837160497338,-1.964253,A Closer Look at a Gamma-Ray Burst,True,-22
+Q17,DOC06860,0,7,17,11.243465926037985,-1.0362674,SN 1996cr: Confirmation of a Luminous Type IIn Supernova in the Circinus Galaxy,False,-10
+Q17,DOC02907,3,11,4,10.801182359163628,2.404581,Multidimensional supernova simulations with approximative neutrino transport. II. Convection and the advective-acoustic cycle in the supernova core,True,7
+Q17,DOC04590,1,99,5,5.209008364547739,1.7062373,Light Curve Calculations of Supernovae from Fallback Gamma-Ray Bursts,False,94
+Q17,DOC07956,1,4,40,12.31526030250664,-3.5394855,Separated before birth: pulsars B2020+28 and B2021+51 as the remnants of runaway stars,False,-36
+Q17,DOC07732,1,36,7,7.345828722453668,0.97260696,Photon Acceleration at Shock Breakout of Trans-Relativistic Supernova,False,29
+Q17,DOC03849,3,15,2,9.96329445653657,3.8552778,Supernova Asymmetries,True,13
+Q17,DOC09102,1,14,3,10.347017260749356,3.2094421,Thermal effects on nuclear symmetry energy with a momentum-dependent effective interaction,False,11
+Q17,DOC08912,0,2,15,13.907145410586004,-0.786403,A deeper search for the progenitor of the Type Ic Supernova 2002ap,False,-13
+Q17,DOC07613,2,1,1,18.651173768753456,5.223336,Oscillation Effects and Time Variation of the Supernova Neutrino Signal,True,0
+Q17,DOC07266,1,17,10,9.673058157979426,-0.24727756,SN 2006bp: Probing the Shock Breakout of a Type II-P Supernova,False,7
+Q17,DOC00153,0,8,11,11.151283688907036,-0.6369658,Oxygen-rich droplets and the enrichment of the ISM,False,-3
+Q18,DOC05910,3,43,6,10.804889247897474,5.057127,Driving Mechanism of Jets and Outflows in Star Formation Process,True,37
+Q18,DOC07548,3,5,4,16.665467915904856,5.17102,Cold Dark Clouds: The Initial Conditions for Star Formation,True,1
+Q18,DOC09025,2,6,12,16.61494179362341,3.7764854,A Hubble View of Star Forming Regions in the Magellanic Clouds,True,-6
+Q18,DOC06805,3,1,5,23.2998163534593,5.109964,Masers as Probes of Massive Star Formation in the Nuclear Disk,True,-4
+Q18,DOC00770,3,2,11,19.35676709475954,3.814527,The Relationship Between Molecular Gas Tracers and Kennicutt-Schmidt Laws,True,-9
+Q18,DOC04654,2,13,8,14.013759753023615,4.23092,Massive stars and globular cluster formation,True,5
+Q18,DOC05180,2,52,10,10.490761973691592,3.9297094,The Stellar Population And Origin Of The Mysterious High-Latitude Star Forming Cloud CG 12,True,42
+Q18,DOC04518,3,48,1,10.642234585752522,6.487079,The star-forming content of the W3 giant molecular cloud,True,47
+Q18,DOC07421,1,4,15,17.071835249820115,3.1177907,Impact of Cosmic Rays on Population III Star Formation,False,-11
+Q18,DOC03484,3,8,22,16.004227539110413,1.9442699,Statistics of Core Lifetimes in Numerical Simulations of Turbulent; Magnetically Supercritical Molecular Clouds,True,-14
+Q18,DOC07155,2,27,3,11.898468963272006,5.2140074,Clustered Star Formation in the Small Magellanic Cloud. A Spitzer/IRAC View of the Star-Forming Region NGC 602/N 90,True,24
+Q18,DOC08222,0,10,24,15.312316096237977,1.2838588,Weather in stellar atmosphere: the dynamics of mercury clouds in alpha Andromedae,False,-14
+Q18,DOC09907,3,32,2,11.295439676996988,6.1576157,The initial conditions of star formation in the Ophiuchus main cloud: Kinematics of the protocluster condensations,True,30
+Q18,DOC02734,2,3,9,19.019484058507366,4.227486,IRAC Observations of CO J=4-3 High-Velocity Cloud in the 30 Doradus Complex in the Large Magellanic Cloud,True,-6
+Q18,DOC09540,0,9,25,15.740108409052931,1.1674563,Evolution of interstellar dust and stardust in the solar neighbourhood,False,-16
+Q18,DOC08849,2,7,7,16.458189646802886,4.7686706,Shock-triggered formation of magnetically-dominated clouds,True,0
+Q19,DOC05178,2,4,15,18.297729801752936,-0.98866117,Mutant knots with symmetry,True,-11
+Q19,DOC08103,2,33,7,9.88523761256189,1.1949974,Segment number of knots,True,26
+Q19,DOC01884,3,5,2,17.787948273993507,3.5268312,Tait's conjectures and odd crossing number amphicheiral knots,True,3
+Q19,DOC02859,3,10,18,15.119820285071466,-1.5653917,A link polynomial via a vertex-edge-face state model,True,-8
+Q19,DOC01269,3,9,11,15.515668039226403,0.18787794,Thistlethwaite's theorem for virtual links,True,-2
+Q19,DOC08452,3,3,3,19.21337971721001,2.8151124,A 3-Stranded Quantum Algorithm for the Jones Polynomial,True,0
+Q19,DOC06193,2,6,5,17.186684976684965,1.3176677,Normalization of twisted Alexander invariants,True,1
+Q19,DOC03884,2,12,8,13.264072017206049,1.0246338,Polynomial cocycles of Alexander quandles and applications,True,4
+Q19,DOC08511,3,28,1,10.101989761006324,4.3984995,The Jones and Alexander polynomials for singular links,True,27
+Q19,DOC00625,2,2,24,19.29548296180364,-2.641446,On the HOMFLY and Tutte polynomials,True,-22
+Q19,DOC07487,2,1,4,20.532713571933908,2.6614206,Logarithmic knot invariants arising from restricted quantum groups,True,-3
+Q19,DOC03190,1,11,10,13.638543222886264,0.36092198,Milnor Invariants for Spatial Graphs,False,1
+Q19,DOC03978,1,8,17,15.559087942507812,-1.2249165,Link concordance; homology cobordism; and Hirzebruch-type defects from iterated p-covers,False,-9
+Q19,DOC08390,2,67,9,8.18548323705148,0.42256925,New Invariants of Long Virtual Knots,True,58
+Q19,DOC08300,3,7,13,15.98226041095104,-0.43563575,A permanent formula for the Jones polynomial,True,-6
+Q19,DOC01208,2,35,6,9.792911262354767,1.2672763,Invariants of Welded Virtual Knots Via Crossed Module Invariants of Knotted Surfaces,True,29
+Q20,DOC04995,3,12,9,22.69079931584824,4.9229655,Search for Direct Photons from $\\sqrt{s_{NN}}=200GeV$ AuAu Collisions Using a New $\\pi^{0}$ Tagging Method in the PHENIX Experiment at RHIC,True,3
+Q20,DOC05298,2,6,7,28.08442095390268,5.4661994,Wakes in a Collisional Quark-Gluon Plasma,True,-1
+Q20,DOC06504,3,5,4,28.093009096800227,6.250662,Hot QCD equations of state and relativistic heavy ion collisions,True,1
+Q20,DOC05543,2,1,5,34.88318329922972,5.960509,$D_{sJ}$(2317) meson production at RHIC,True,-4
+Q20,DOC01645,3,2,3,32.2987781698475,6.8877516,Relativistic Hydrodynamics at RHIC and LHC,True,-1
+Q20,DOC04820,3,4,6,29.82920097511203,5.89166,Search for color charge dependence of energy loss at RHIC,True,-2
+Q20,DOC05558,3,18,8,20.44572154357862,4.9679885,Heaviness of Heavy Quarkonia in Heavy Ion Collisions,True,10
+Q20,DOC00103,1,10,15,23.669905369338657,2.4585116,Multiple Parton Scattering in Nuclei: Quark-quark Scattering,False,-5
+Q20,DOC03912,3,7,2,25.392990918326245,6.889628,Quark Coalescence based on a Transport Equation,True,5
+Q20,DOC08903,3,3,1,31.462406387630946,8.128665,Non-Abelian Plasma Instabilities for Extreme Anisotropy,True,2
+Q20,DOC06661,3,8,10,24.626664706237776,4.905572,Global polarization of QGP in non-central heavy ion collisions at high energies,True,-2
+Q20,DOC00254,2,9,28,23.84186015291205,0.79580975,Gluon Radiation of an Expanding Color Skyrmion in the Quark-Gluon Plasma,True,-19
