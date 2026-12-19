@@ -14,6 +14,7 @@ sys.path.insert(0, str(ROOT))
 
 import pandas as pd
 import streamlit as st
+import streamlit.components.v1 as components
 
 from src.config import SEED, Config
 from src.data import load_corpus
@@ -142,6 +143,21 @@ font-size:.78rem;display:flex;align-items:center;justify-content:center;color:#4
 .tetap{background:rgba(120,130,160,.16);color:#55658a}
 .sub{font-size:1.05rem;font-weight:700;margin:4px 6px 10px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+[data-testid="stTextInput"] input:disabled{-webkit-text-fill-color:#2b3a55;opacity:1;cursor:not-allowed}
+[data-testid="InputInstructions"]{display:none}
+/* tanda silang kecil di dalam kolom Query (digambar dengan CSS agar selalu tepat di tengah, tidak bergantung font) */
+[data-testid="stForm"]{position:relative}
+.st-key-tombol_batal{position:absolute;top:52px;right:30px;width:auto!important;z-index:5}
+.st-key-tombol_batal button{position:relative;min-height:0!important;width:28px;height:28px;padding:0!important;border-radius:50%!important;
+  background:transparent!important;border:none!important;box-shadow:none!important}
+.st-key-tombol_batal button *{font-size:0!important;color:transparent!important}
+.st-key-tombol_batal button::before,.st-key-tombol_batal button::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.6px;
+  margin:-.8px 0 0 -6px;background:#5d6f93;border-radius:1px;transition:background .15s}
+.st-key-tombol_batal button::before{transform:rotate(45deg)}
+.st-key-tombol_batal button::after{transform:rotate(-45deg)}
+.st-key-tombol_batal button:hover{background:rgba(120,170,230,.18)!important;transform:none}
+.st-key-tombol_batal button:hover::before,.st-key-tombol_batal button:hover::after{background:var(--biru-tua)}
+.st-key-tombol_batal button:active{transform:scale(.88)}
 </style>
 """
 st.markdown(CSS, unsafe_allow_html=True)
@@ -300,16 +316,36 @@ if pakai_ce:
 
 # ----------------------------------------------------------------------------- input query
 contoh = contoh_query()
-if not contoh:
-    st.error("Berkas data/queries.csv tidak ditemukan atau kosong, sehingga query uji tidak dapat dimuat.")
-    st.stop()
+# Dropdown contoh hanya untuk memilih: kolom saringnya dibuat read-only (tidak bisa diketik).
+components.html(
+    """<script>
+    const kunci = () => {
+      const doc = window.parent.document;
+      doc.querySelectorAll('[data-testid="stSelectbox"] input').forEach(el => {
+        el.setAttribute('readonly', 'true'); el.setAttribute('inputmode', 'none');
+        el.style.caretColor = 'transparent'; el.style.cursor = 'pointer';
+      });
+    };
+    kunci(); new MutationObserver(kunci).observe(window.parent.document.body, {childList: true, subtree: true});
+    </script>""", height=0)
+n_reset = st.session_state.setdefault("n_reset", 0)   # naik 1 setiap tombol Batal ditekan -> kolom kembali kosong
+pilihan = st.selectbox("Gunakan contoh query uji (tersedia 20 query)", contoh, index=None, key=f"pilihan_{n_reset}",
+                       placeholder="Klik untuk memilih query uji, atau kosongkan lalu ketik sendiri di kolom Query")
 with st.form("form_cari"):
-    query = st.selectbox("Gunakan contoh query uji (tersedia 20 query)", contoh, index=None, placeholder="Pilih salah satu query uji")
+    # Bila contoh dipilih, kolom terisi otomatis dan terkunci; bila belum, pengguna bebas mengetik.
+    query = st.text_input("Query", value=pilihan or "", disabled=pilihan is not None, key=f"query_{n_reset}_{pilihan}",
+                          placeholder="mis. black hole entropy and Hawking radiation")
     kirim = st.form_submit_button("Cari")
+    batal = st.form_submit_button("✕", key="tombol_batal", help="Hapus query dan hasil pencarian")
+
+if batal:  # bersihkan pilihan, kolom query, dan hasil pencarian
+    st.session_state["n_reset"] = n_reset + 1
+    st.session_state.pop("query_aktif", None)
+    st.rerun()
 
 if kirim:
-    if not query:
-        st.warning("Pilih salah satu query uji terlebih dahulu.")
+    if not query.strip():
+        st.warning("Query kosong. Masukkan kata kunci pencarian atau pilih salah satu query uji.")
         st.session_state.pop("query_aktif", None)
     else:
         st.session_state["query_aktif"] = query.strip()
