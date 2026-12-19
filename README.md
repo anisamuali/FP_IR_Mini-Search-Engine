@@ -33,7 +33,7 @@ dengan efektivitas identik. Rincian di `hasil/`, grafik di `hasil/gambar/`.
 | Nama | NIM | Peran | Rincian tugas |
 |---|---|---|---|
 | Anisa Nur Azizah | 24081010238 | Perancang arsitektur, pengembang pipeline IR, penguji & evaluator | Pengumpulan dan validasi korpus; EDA; praproses teks; inverted index dan baseline BM25; re-ranking Cross-Encoder dan pipeline multi-stage; pooling relevance judgment; evaluasi (P@10, MAP, MRR, nDCG@10); uji signifikansi; error analysis; analisis sensitivitas parameter dan trade-off efisiensi; unit test; refaktor ke kode modular |
-| Aisha Nurmahia Arsanti | 24081010178 | Pengembang antarmuka | Antarmuka pencarian Streamlit (`app.py`): mode pencarian, pengaturan top-k/kandidat/k1/b, tampilan skor dan sumber, perbandingan peringkat |
+| Aisha Nurmahia Arsanti | 24081010178 | Pengembang antarmuka | Pengembang antarmuka Streamlit (`app.py`), penyusun ulang laporan, dan validator data laporan |
 | Stefani Nissi Nababan | 24081010114 | Penulis laporan | Penyusunan laporan proyek kelompok |
 
 ## Struktur repositori
