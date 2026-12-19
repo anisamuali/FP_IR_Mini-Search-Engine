@@ -300,15 +300,16 @@ if pakai_ce:
 
 # ----------------------------------------------------------------------------- input query
 contoh = contoh_query()
-pilihan = st.selectbox("Contoh query (opsional)", ["(ketik sendiri)"] + contoh)
+if not contoh:
+    st.error("Berkas data/queries.csv tidak ditemukan atau kosong, sehingga query uji tidak dapat dimuat.")
+    st.stop()
 with st.form("form_cari"):
-    query = st.text_input("Query", value="" if pilihan == "(ketik sendiri)" else pilihan,
-                          placeholder="mis. black hole entropy and Hawking radiation")
+    query = st.selectbox("Gunakan contoh query uji (tersedia 20 query)", contoh, index=None, placeholder="Pilih salah satu query uji")
     kirim = st.form_submit_button("Cari")
 
 if kirim:
-    if not query.strip():
-        st.warning("Query kosong. Masukkan kata kunci pencarian.")
+    if not query:
+        st.warning("Pilih salah satu query uji terlebih dahulu.")
         st.session_state.pop("query_aktif", None)
     else:
         st.session_state["query_aktif"] = query.strip()
