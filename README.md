@@ -43,6 +43,8 @@ FP_IR_Mini Search Engine/
 ├── README.md
 ├── requirements.txt
 ├── app.py                    antarmuka pencarian (Streamlit)
+├── .streamlit/               tema tampilan streamlit
+│   └── config.toml           
 ├── data/
 │   ├── README.md             sumber, lisensi, dan cara menyiapkan korpus
 │   ├── korpusIR.xlsx         korpus 10.000 dokumen bersih (id, judul, abstract)
